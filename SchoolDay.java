@@ -2,7 +2,7 @@
  * A school day. This file uses inheritance because this class extends DayEntry, so it reuses all of its
  * fields, getters, setters, and CSV code without copying any of it.
  * 
- * I made two types of days to be recorded when the user enters data: schoolday and weekend. This file is for the SchoolDay class, and it is an extension (child class) of the DayEntry class, meaning it INHERITS all the methods that DayEntry has.
+ * I made two types of days to be recorded when the user enters data: schoolday and weekend. This file is for the SchoolDay class, and it is an extension (child class) of the DayEntry class, meaning it INHERITS all the fields and methods that DayEntry has.
  */
 public class SchoolDay extends DayEntry {
 
